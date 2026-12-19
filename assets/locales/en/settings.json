@@ -1,0 +1,109 @@
+{
+  "title": "Settings",
+  "letsnow": "Let it snow",
+  "languageCard": {
+    "languageFormat": "Language: {{language}}"
+  },
+  "count": {
+    "chars": "Characters:",
+    "arts": "Artifacts:",
+    "weapons": "Weapons:",
+    "teams": "Teams:",
+    "teamVersions_one": "+ {{count}} version",
+    "teamVersions_other": "+ {{count}} versions",
+    "loadouts": "Loadouts:",
+    "builds": "Builds: ",
+    "buildTcs": "TC Builds: ",
+    "total": "Total:",
+    "new": "New:",
+    "updated": "Updated:",
+    "removed": "Removed:",
+    "unchanged": "Unchanged:",
+    "upgraded": "Upgraded:",
+    "invalid": "Invalid:",
+    "dbTotal": "Merged Total:",
+    "notInImport": "Not in Import:"
+  },
+  "DatabaseCard": {
+    "title": "Database",
+    "button": {
+      "download": "Download",
+      "copy": "Clipboard",
+      "delete": "Delete",
+      "upload": "Upload",
+      "swap": "Swap"
+    },
+    "currentDB": "Current Database"
+  },
+  "uploadCard": {
+    "title": "Database Upload",
+    "replaceDatabase": "Update Database",
+    "replaceAndRemove": "Update and remove {{items}}",
+    "removeCount": {
+      "weapons_one": "{{count, number}} weapon",
+      "weapons_other": "{{count, number}} weapons",
+      "artifacts_one": "{{count, number}} artifact",
+      "artifacts_other": "{{count, number}} artifacts",
+      "characters_one": "{{count, number}} character",
+      "characters_other": "{{count, number}} characters"
+    },
+    "partial": {
+      "title": "This file looks like only part of your inventory",
+      "weapons": "Weapons not in this file: {{missing, number}} of your {{total, number}} (the file has {{inFile, number}}).",
+      "artifacts": "Artifacts not in this file: {{missing, number}} of your {{total, number}} (the file has {{inFile, number}}).",
+      "kept": "They are kept. Turn on “{{option}}” only if this file is your whole inventory.",
+      "removed": "Updating will remove them."
+    },
+    "emptyKept": {
+      "weapons": "This file has no weapons, so your weapons ({{count, number}}) are kept.",
+      "artifacts": "This file has no artifacts, so your artifacts ({{count, number}}) are kept.",
+      "characters": "This file has no characters, so your characters ({{count, number}}) are kept."
+    },
+    "hint": "Load your JSON file here...",
+    "hintPaste": "...or paste your data below.",
+    "dbSource": "Data source:",
+    "goodUpload": {
+      "title": "<strong>Genshin Open Object Description</strong> (GOOD) format"
+    },
+    "error": {
+      "jsonParse": "Unable to parse JSON file.",
+      "unknown": "Unknown file format.",
+      "teamFile": "This is a team’s file, not a database backup. Import it in Teams → Import team.",
+      "monaInvalid": "Invalid Mona-Uranai file format",
+      "goInvalid": "Invalid backup file format.",
+      "fileRead": "Unable to read the selected file."
+    },
+    "status": {
+      "reading": "Reading file…",
+      "parsing": "Parsing JSON…",
+      "importing": "Processing database…",
+      "stage": {
+        "characters": "Importing characters…",
+        "weapons": "Importing weapons…",
+        "artifacts": "Importing artifacts…",
+        "builds": "Importing builds and loadouts…",
+        "teams": "Importing teams…",
+        "settings": "Finalizing settings…"
+      },
+      "updating": "Updating database…",
+      "savingBackup": "Saving backup…"
+    },
+    "pastedData": "Pasted JSON",
+    "openTeamImport": "Open in Import team",
+    "buttons": {
+      "open": "Open",
+      "clear": "Clear",
+      "detectDups": "Detect Updates/Dupes",
+      "delWepArtiNotInImport": "Delete weapons/artifacts not in import",
+      "delCharNotInImport": "Delete characters not in import"
+    },
+    "tooltip": {
+      "detectdup": "Find upgrades/duplicates in your inventory and merge the import into it.",
+      "ignoreDup": "Do not detect upgrades/duplicates. The import will be added on top of your existing inventory.",
+      "delWepArtiNotInImport": "Assume the import is your full inventory of weapons and artifacts. Weapons and artifacts in your inventory that don't exist in the import will be deleted. A kind the import has none of (no weapons, or no artifacts) is kept.",
+      "keepWepArtiNotInImport": "Assume the import is a partial inventory of weapons and artifacts. Nothing will be deleted.",
+      "delCharNotInImport": "Assume the import is your full inventory of characters. Characters in your inventory that don't exist in the import will be deleted.",
+      "keepCharNotInImport": "Assume the import is a partial inventory of characters. Nothing will be deleted."
+    }
+  }
+}

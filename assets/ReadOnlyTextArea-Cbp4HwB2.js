@@ -1,0 +1,1 @@
+import{mn as e,pn as t,q as n}from"./vendor-CIDoxeFW.js";t();var r=e(`textarea`)({width:`100%`,fontFamily:`monospace`,resize:`vertical`,minHeight:`5em`});function i({value:e}){return n(r,{readOnly:!0,value:e,onClick:e=>{let t=e.target;t.selectionStart=0,t.selectionEnd=t.value.length}})}export{i as t};

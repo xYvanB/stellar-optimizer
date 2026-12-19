@@ -1,0 +1,82 @@
+{
+  "intro": "<0>¿Qué es Stellar Optimizer?</0><1>Stellar Optimizer es una página web de código libre hecha por fans del juego RPG de acción gacha <1><strong>Genshin Impact</strong></1>. Está principalmente dirigido a ayudar a los jugadores con un aspecto complejo del juego: la Optimización de Artefactos. Ya que los artefactos son elementos altamente aleatorizados que contribuyen directamente a cómo de efectivos son tus personajes en el juego, Stellar Optimizer tratará de encontrar los mejores artefactos para tus personajes basado en tu inventario de artefactos actual.</1><2>Stellar Optimizer puede realizar un seguimiento de tus artefactos, permitiendo filtrar/comparar artefactos con más facilidad, sirviendo como herramienta para ayudar a los usuarios a encontrar buenos artefactos en su inventario para subir de nivel, y malos artefactos para usar como relleno.</2><3>Como Stellar Optimizer puede replicar las estadísticas exactas de cualquier personaje, junto con los cálculos de todas sus cifras de daño hasta un 1% de precisión, también puede servir como calculadora de Daño, y como herramienta para teorizar.</3>",
+  "quickLinksCard": {
+    "title": "Enlaces Rápidos",
+    "buttons": {
+      "tyGuide": {
+        "title": "Lista de Reproducción de Guías de Youtube",
+        "tooltip": "Aprende a usar el Optimizador de Genshin"
+      },
+      "scanners": {
+        "title": "Escáneres Automáticos",
+        "tooltip": "Programas de terceros que escanean automáticamente artefactos del juego"
+      },
+      "kqm": {
+        "title": "KeqingMains"
+      },
+      "devDiscord": {
+        "title": "Discord de Desarrollo de Genshin",
+        "tooltip": "Comunidad de desarrolladores de herramientas de Genshin"
+      },
+      "good": {
+        "title": "BUENA Documentación",
+        "tooltip": "Documentación del Descriptor de Objetos Abiertos de Genshin"
+      }
+    }
+  },
+  "inventoryCard": {
+    "title": "Tu inventario",
+    "loadouts_one": "{{count}} loadout de personaje",
+    "loadouts_other": "{{count}} loadouts de personajes",
+    "recentTeams": "Equipos recientes",
+    "allTeams": "Todos los equipos"
+  },
+  "vidGuideCard": {
+    "title": "Guías de Video"
+  },
+  "teamCard": {
+    "title": "Conoce al Equipo",
+    "jobTitle": {
+      "leadDev": "Desarrollador Principal",
+      "dev": "Desarrollador",
+      "mod": "Moderador"
+    }
+  },
+  "gettingStarted": {
+    "title": "Prepara tu primera build",
+    "subtitle": "Cuatro pasos para pasar de un inventario vacío a un equipo optimizado. Todo se guarda en este navegador.",
+    "hide": "Ocultar",
+    "done": "Hecho",
+    "steps": {
+      "characters": {
+        "title": "Añade tus personajes",
+        "description": "Impórtalos desde la vitrina de personajes de tu perfil del juego con tu UID, con las armas y artefactos que llevan. O elígelos a mano.",
+        "action": "Añadir a mano",
+        "enka": "Importar desde Enka"
+      },
+      "artifacts": {
+        "title": "Trae tus artefactos y armas",
+        "description": "Importa un archivo GOOD de un escáner de artefactos, o añade artefactos a mano en la página Artefactos.",
+        "action": "Importar un archivo",
+        "scanners": "Buscar un escáner"
+      },
+      "team": {
+        "title": "Forma un equipo",
+        "description": "Junta hasta cuatro personajes para que se cuenten los buffs del equipo, la resonancia y las reacciones.",
+        "action": "Crear un equipo"
+      },
+      "optimize": {
+        "title": "Optimiza una build",
+        "description": "Elige el daño que quieres maximizar y deja que el optimizador busque entre tus artefactos.",
+        "action": "Abrir el optimizador"
+      }
+    }
+  },
+  "hero": {
+    "title": "Planifica builds con lo que tienes",
+    "addCharacters": "Añadir personajes",
+    "createTeam": "Crear un equipo",
+    "openTeams": "Abrir tus equipos",
+    "importData": "Importar datos"
+  }
+}

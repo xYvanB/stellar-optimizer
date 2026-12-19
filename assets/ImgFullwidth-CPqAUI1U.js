@@ -1,0 +1,1 @@
+import{mn as e,pn as t}from"./vendor-CIDoxeFW.js";t();var n=e(`img`)({width:`100%`,height:`auto`});export{n as t};
