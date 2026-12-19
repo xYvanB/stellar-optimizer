@@ -91,6 +91,7 @@ import type { TeamBuff } from './buffs'
 import { buffsForAttacker, useTeamBuffs } from './buffs'
 import { changeBurstCadence, useDraftEnergy } from './draftEnergy'
 import { FrameDataPanel, type FrameTab } from './FrameDataPanel'
+import { FrameRateChip } from './FrameRateChip'
 import { GcsimImportDialog } from './GcsimImport'
 import { gcsimLinkOf } from './gcsimLink'
 import { HitsExportButton } from './HitsExport'
@@ -1355,6 +1356,7 @@ function WriterModal({
   const openDetail = useCallback(() => setDetailOpen(true), [])
   const timingEdited =
     timing.swapFrames !== undefined ||
+    timing.targetFps !== undefined ||
     keys.some((k) => Object.keys(frameData[k] ?? {}).length > 0) ||
     (!!result &&
       Object.keys(frameOverrides(result.rotation, timing.edits)).length > 0)
@@ -2036,6 +2038,7 @@ function WriterModal({
                             />
                           )
                         })}
+                      <FrameRateChip timing={timing} setTiming={setTiming} />
                       <SwapTimeChip timing={timing} setTiming={setTiming} />
                     </Box>
                   </Box>
